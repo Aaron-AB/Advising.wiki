@@ -1,3 +1,8 @@
+# UML Class Diagram 
+
+
+
+
 # Conformance to SOLID Principles
 The team made an to ensure the code conformed to SOLID principles as much as possible. Conformance to solid principles can be seen in the following ways.
 
