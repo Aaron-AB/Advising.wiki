@@ -1,1 +1,4 @@
-Welcome to the Advising wiki!
+# Welcome to the Advising wiki!
+## Contents
+### Introduction
+
