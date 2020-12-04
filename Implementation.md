@@ -19,12 +19,12 @@
 # Run Application
 ## Main
 Run the AdvisingSystem.java file from VSCODE
-![AdvisingSystem.java](https://imgur.com/a/gH0FeJq)
+![AdvisingSystem.java](https://i.imgur.com/9A6Igtu.png)
 
 ## Test
 With Java Extension Pack Installed, you can select the Flask icon on the left of VSCODE and run all tests
 present from there.
-![Test](https://imgur.com/a/GQRpEwR)
+![Test](https://i.imgur.com/bq8Xlf2.png)
 
 ## Jar Executable
 To run the jar file open a new VSCODE terminal and navigate to the jar file present in the main directory(Advising-main.jar)\
