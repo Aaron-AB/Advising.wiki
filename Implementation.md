@@ -17,6 +17,15 @@
 * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 
 # Run Application
+## Main
+Run the AdvisingSystem.java file from VSCODE
 
+## Test
+With Java Extension Pack Installed, you can select the Flask icon on the left of VSCODE and run all tests
+present from there.
+
+## Jar
+To run the jar file in terminal navigate to the jar file present in the main directory ( and run
+>
 
 
