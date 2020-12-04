@@ -3,6 +3,8 @@ The team made an to ensure the code conformed to SOLID principles as much as pos
 
 # Single Responsibility Principle (SRP). 
 All the classes within this solution have a single responsibility.
+# Open/Closed Principle 
+The solution is open for extension and closed for modification as other advising strategies can be added to the interface. If DCIT chooses to add another degree program to the system, they can do so by creating a new concrete strategy and have it implement the Academic Advising interface.
 
 
 # Design Patterns:
