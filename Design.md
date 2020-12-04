@@ -9,9 +9,16 @@ The team made an to ensure the code conformed to SOLID principles as much as pos
 
 **Single Responsibility Principle (SRP).** 
 All the classes within this solution have a single responsibility.
+![](https://i.imgur.com/WPD28Z2.jpg)
 
 **Open/Closed Principle**
 The solution is open for extension and closed for modification as other advising strategies can be added to the interface. If DCIT chooses to add another degree program to the system, they can do so by creating a new concrete strategy and have it implement the Academic Advising interface.
+
+**Interface Segregation Principle**
+Interfaces in the solution were well defined so that the classes that implement them required the functionality of all the methods they defined. This is seen in the Academic Advising interface as the subtypes CSAdvising and ITAdvising required implementations for the methods defined in the interface to successfully advise a student. 
+ 
+**Dependency Inversion Principle** 
+All the high-level abstraction in the solution were separated from the lower level abstractions. The GUI interacted with the Academic System and a Student to obtain a recommended list of courses for the student. The level of abstractions used hid the process of validation and comparisons on a Course object in the concrete strategy classes to produce the recommended list of courses. The reading of data files was also hidden from the rest of the system.  
 
 
 # Design Patterns:
