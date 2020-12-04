@@ -6,9 +6,10 @@
 # Conformance to SOLID Principles
 The team made an to ensure the code conformed to SOLID principles as much as possible. Conformance to solid principles can be seen in the following ways.
 
-# Single Responsibility Principle (SRP). 
+**Single Responsibility Principle (SRP).** 
 All the classes within this solution have a single responsibility.
-# Open/Closed Principle 
+
+**Open/Closed Principle **
 The solution is open for extension and closed for modification as other advising strategies can be added to the interface. If DCIT chooses to add another degree program to the system, they can do so by creating a new concrete strategy and have it implement the Academic Advising interface.
 
 
