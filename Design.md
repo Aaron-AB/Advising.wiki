@@ -5,7 +5,7 @@ The team made an to ensure the code conformed to SOLID principles as much as pos
 All the classes within this solution have a single responsibility.
 
 
-#Design Patterns:
+# Design Patterns:
 1) **Facade Design Pattern:** This took the form of the AdvisingAgent that hides the other system elements from the user. This was used to allow extensibility to the project. This also plays a part in the second design pattern used, the Strategy Design Pattern. The AdvisingAgent Facade implementation adds substitutability and promotes loose coupling. This is a simple implementation of the Facade to prevent speculative generality while still allow it to be open for modification. 
 
 2) **Strategy Design Pattern:** This is implemented where the AcademicAdvising Interface provides the abstraction for the ITAdvising and CSAdvising. Additionally, the AdvisingContext is also part of this strategy design pattern. The benefit of this is that most degree throughout the university can implement the methods to their preferences. This allows for great extensibility and limits the need for many if or switch statements since the entire class ie ( ITAdvising and CSAdvising) is dedicated to a specific degree. This also assists in enforcing the SOLID principles. 
